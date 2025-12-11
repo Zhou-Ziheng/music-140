@@ -1,0 +1,334 @@
+{
+    "music": [
+        {
+            "name": "Tom Dooley",
+            "artist": "The Kingston Trio",
+            "year": 1958,
+            "genre": "Folk",
+            "path": "Tom-Dooley.mp3",
+            "moreInfo": [
+                "Part of the Folk Revival - baby boomers reaching college age",
+                "More 'produced' than earlier folk - smoother, more arranged",
+                "Carried traditional folk sound to a new generation"
+            ]
+        },
+        {
+            "name": "Please Please Me",
+            "artist": "The Beatles",
+            "year": 1963,
+            "genre": "Rock",
+            "path": "Please-Please-Me.mp3",
+            "moreInfo": [
+                "The Beatles' first #1 hit in the UK (January 1963)",
+                "Ringo Starr on drums (first recording with Ringo)",
+                "AABA form with change in rhythmic density in B section",
+                "Hook appears 17 times - simple but unforgettable musical idea"
+            ]
+        },
+        {
+            "name": "Yesterday",
+            "artist": "The Beatles",
+            "year": 1965,
+            "genre": "Rock",
+            "path": "Yesterday.mp3",
+            "moreInfo": [
+                "From the album 'Help!' (July 1965) - their second film",
+                "Primarily written by Paul McCartney (unlike joint-written earlier songs)",
+                "First tangible result of US tour - Beatles met Bob Dylan",
+                "AABA form with string quartet - influenced by George Martin",
+                "Marks beginning of Beatles lyrics revolution"
+            ]
+        },
+        {
+            "name": "Tomorrow Never Knows",
+            "artist": "The Beatles",
+            "year": 1966,
+            "genre": "Rock",
+            "path": "Tomorrow-Never-Knows.mp3",
+            "moreInfo": [
+                "From Revolver album (1966) - composed by John Lennon",
+                "Lyrics based on the Tibetan Book of the Dead",
+                "Based on a drone - uses Tamboura (classical Indian instrument)",
+                "Vocal double-tracked and run through Leslie speaker cabinet",
+                "Uses tape loops (avant-garde) and backwards recording",
+                "Considered founding song of Acid Rock/Psychedelic Rock genre",
+                "Unplayable in concert - band losing interest in live performances"
+            ]
+        },
+        {
+            "name": "King Bee",
+            "artist": "The Rolling Stones",
+            "year": 1964,
+            "genre": "Blues Rock",
+            "path": "King-Bee.mp3",
+            "moreInfo": [
+                "Originally written by Slim Harpo",
+                "Early example of British Blues Revival",
+                "Rolling Stones presented as blue collar (though came from middle class)",
+                "Dick Rowe signed Rolling Stones after turning down The Beatles"
+            ]
+        },
+        {
+            "name": "My Generation",
+            "artist": "The Who",
+            "year": 1965,
+            "genre": "Rock",
+            "path": "My-Generation.mp3",
+            "moreInfo": [
+                "The Who - also British Blues Revival band (promotional line: maximum R&B)",
+                "Famous for Roger Daltrey's stutter",
+                "The Who pushed concept album to extreme - later released rock operas",
+                "Anthem of 1960s youth culture"
+            ]
+        },
+        {
+            "name": "Stop in the Name of Love",
+            "artist": "The Supremes, Holland-Dozier-Holland",
+            "year": 1965,
+            "genre": "Soul",
+            "path": "Stop-in-the-Name-of-Love.mp3",
+            "moreInfo": [
+                "Motown Records, Detroit - 'Hitsville U.S.A.'",
+                "Written by Holland/Dozier/Holland songwriting team",
+                "Title is a pun on 'stop in the name of the law'",
+                "Strong dance beat, idealized romance lyrics",
+                "Detailed arrangement with vibraphone",
+                "Less gospel influence - Diana Ross's soft, breathy vocals"
+            ]
+        },
+        {
+            "name": "Try A Little Tenderness",
+            "artist": "Otis Redding",
+            "year": 1966,
+            "genre": "Soul",
+            "path": "Try-A-Little-Tenderness.mp3",
+            "moreInfo": [
+                "Stax Records, Memphis - 'Soulsville USA'",
+                "TPA song written in 1920s, hit for Bing Crosby in 1933",
+                "Unrestrained energy in performance - not lip-synced",
+                "Stax focus: energy of performance over accuracy",
+                "Collective decision making, less emphasis on arrangements than Motown"
+            ]
+        },
+        {
+            "name": "Soul Man",
+            "artist": "Sam and Dave",
+            "year": 1967,
+            "genre": "Soul",
+            "path": "Soul-Man.mp3",
+            "moreInfo": [
+                "Stax Records - written by Isaac Hayes and David Porter",
+                "Very simple arrangement, no background vocals",
+                "Mistake in recording - horn player forgot first entry in second verse",
+                "Characteristic of Stax - didn't care as long as energy was there",
+                "'Soul' as term for black culture"
+            ]
+        },
+        {
+            "name": "Respect",
+            "artist": "Aretha Franklin",
+            "year": 1967,
+            "genre": "Soul",
+            "path": "Respect.mp3",
+            "moreInfo": [
+                "1966 - Atlantic begins working with FAME (Florence Alabama Musical Enterprises)",
+                "Originally written by Otis Redding (minor hit)",
+                "Originally about romantic relationship from male POV",
+                "Aretha's version flips gender roles",
+                "Became anthem for Civil Rights Movement and Feminist Movement",
+                "Beginning of more militant sound"
+            ]
+        },
+        {
+            "name": "I Feel Good",
+            "artist": "James Brown",
+            "year": 1965,
+            "genre": "Funk",
+            "path": "I-Feel-Good.mp3",
+            "moreInfo": [
+                "1965 crossover hit - Pop #8, R&B #1 for eight weeks",
+                "AABA structure - 'black folks like the blues, white folks like something different in middle'",
+                "Known as 'Soul Brother #1' - popular among both white and black audiences",
+                "1963: 'Live at the Apollo' - first album by African-American artist to sell 1M+ copies"
+            ]
+        },
+        {
+            "name": "Get Up (I Feel Like Being a) Sex Machine",
+            "artist": "James Brown",
+            "year": 1970,
+            "genre": "Funk",
+            "path": "Get-Up.mp3",
+            "moreInfo": [
+                "1970 - funk song (Cold Sweat 1967 introduced funk style)",
+                "Deprivilege of melody and harmony in favor of rhythm",
+                "First chord change is more than 2 minutes in",
+                "Percussive timbre, interlocking groove - West African drum ensemble influence",
+                "Cyclical - pleasure in repetition, open-ended forms",
+                "'The One' - emphasis on first beat",
+                "Brought riff-based composition into mainstream of Western popular music"
+            ]
+        },
+        {
+            "name": "This Land is Your Land",
+            "artist": "Guthrie and Weavers",
+            "year": 1956,
+            "genre": "Folk",
+            "path": "This-Land-is-Your-Land.mp3",
+            "moreInfo": [
+                "The Weavers - Pete Seeger's folk music quartet (Woody Guthrie's protege)",
+                "Written by Woody Guthrie in 1940 - outraged by 'God Bless America'",
+                "Pre-WW2: folk music associated with political left, union movement",
+                "Guthrie: 'this machine kills fascists'",
+                "The Weavers successful late 1940s-1952, blacklisted in 1952 (HUAC/McCarthyism)"
+            ]
+        },
+        {
+            "name": "Hard Rain",
+            "artist": "Bob Dylan",
+            "year": 1963,
+            "genre": "Folk",
+            "path": "Hard-Rain.mp3",
+            "moreInfo": [
+                "1961-1965: Bob Dylan as traditional folk singer/songwriter",
+                "Heavily influenced by Woody Guthrie and Pete Seeger",
+                "Lyric style - 'timeless lyrics' with repetition ('and what did you X, my Y')",
+                "Sounds like fairy tale, uses numbers reminiscent of Bible",
+                "Bleak commentary - nuclear war? Cuban Missile Crisis (October 1962)",
+                "Inspired by traditional ballad 'Lord Randall'"
+            ]
+        },
+        {
+            "name": "Like a Rolling Stone",
+            "artist": "Bob Dylan",
+            "year": 1965,
+            "genre": "Folk Rock",
+            "path": "Like-a-Rolling-Stone.mp3",
+            "moreInfo": [
+                "1965: 'Dylan Goes Electric' at Newport Folk Festival",
+                "Influenced by The Beatles - controversy wasn't electric vs acoustic, but selling out",
+                "Creation of 'Folk Rock' - fusing lyric depth of folk with 60s pop/rock sounds",
+                "#2 Billboard Hot 100 / #1 Cashbox Top 100",
+                "From Highway 61 Revisited (1965)"
+            ]
+        },
+        {
+            "name": "Truckin",
+            "artist": "Grateful Dead",
+            "year": 1970,
+            "genre": "Rock",
+            "path": "Truckin.mp3",
+            "moreInfo": [
+                "Very much counter culture band - communal spirit, kept door unlocked",
+                "Followed in footsteps of Bob Dylan post-electric",
+                "Loose arrangement typical of folk rock, constantly making small changes",
+                "Role of improvisation (jamming) - album version ~4.5 min, live up to 17 min",
+                "Every Grateful Dead concert different - no fixed setlists",
+                "Coined phrase 'What a long strange trip it's been'"
+            ]
+        },
+        {
+            "name": "White Rabbit",
+            "artist": "Jefferson Airplane",
+            "year": 1967,
+            "genre": "Psychedelic Rock",
+            "path": "White-Rabbit.mp3",
+            "moreInfo": [
+                "Acid Rock/Psychedelic Rock - musical experimentation influenced by The Beatles",
+                "Fairly short for counter culture song",
+                "Bolero rhythm, drug references in lyrics",
+                "'Alice's Adventures in Wonderland' (1865) by Lewis Carroll",
+                "Crescendoing entire song - metaphor for drug experience",
+                "1967: The Summer of Love (San Francisco)"
+            ]
+        },
+        {
+            "name": "Voodoo Child",
+            "artist": "Jimi Hendrix",
+            "year": 1968,
+            "genre": "Rock",
+            "path": "Voodoo-Child.mp3",
+            "moreInfo": [
+                "Psychedelic Blues - technical virtuoso, control of high levels of distortion",
+                "Blues-influenced - can hear in voice, percussive inflection",
+                "Blues-structured lyrics (a-a-b), though not 12-bar blues",
+                "'Wah-wah' pedal - popularized by Hendrix, originally for trumpet",
+                "Whammy bar - been around, but Hendrix 'cranked it up to 11'",
+                "1967 - from Electric Ladyland"
+            ]
+        },
+        {
+            "name": "War Pigs",
+            "artist": "Black Sabbath",
+            "year": 1970,
+            "genre": "Heavy Metal",
+            "path": "War-Pigs.mp3",
+            "moreInfo": [
+                "Founding band of Heavy Metal (with Deep Purple, Led Zeppelin)",
+                "British - 'doomy music' - madness, futility of war",
+                "From Paranoid album (1970)",
+                "Tempo changes, instrumental changes, lyrics focus on alienation and futility",
+                "Lower level of distortion than later heavy metal",
+                "Response to failure of Counterculture - shift from collective to individual"
+            ]
+        },
+        {
+            "name": "Highway Star",
+            "artist": "Deep Purple",
+            "year": 1972,
+            "genre": "Hard Rock",
+            "path": "Highway-Star.mp3",
+            "moreInfo": [
+                "Founding band of Hard Rock/Heavy Metal (British)",
+                "Jon Lord - electric organ (classically trained pianist)",
+                "Virtuosic vocal performance during introduction",
+                "Chuck Berry-style lyrics",
+                "Classical influences in musicianship and approach to solos",
+                "Deep Purple - 'Concerto for Group and Orchestra' (1969)"
+            ]
+        },
+        {
+            "name": "Whole Lotta Love",
+            "artist": "Led Zeppelin",
+            "year": 1969,
+            "genre": "Rock",
+            "path": "Whole-Lotta-Love.mp3",
+            "moreInfo": [
+                "Founding band of Hard Rock/Heavy Metal - grew out of The Yardbirds",
+                "Significant blues influence, also strong acoustic/Celtic influence",
+                "Virtuosic musicianship, mastery of recording studio",
+                "No interest in 'editing' for singles",
+                "Blues-riff-based, middle section similar to psychedelic approach",
+                "Sued by Willie Dixon of Chess Records ('You Need Love', 1962 - Muddy Waters)"
+            ]
+        },
+        {
+            "name": "Walk This Way",
+            "artist": "Run DMC",
+            "year": 1986,
+            "genre": "Hip Hop",
+            "path": "Walk-This-Way.mp3",
+            "moreInfo": [
+                "1986 - originally by Aerosmith (1975)",
+                "First major rap-rock crossover hit",
+                "1981: MTV on air - rap excluded until 1985-1986",
+                "'Walk This Way' was first rap on MTV",
+                "Helped bring hip hop to mainstream audiences"
+            ]
+        },
+        {
+            "name": "Rappers Delight",
+            "artist": "Sugar Hill Gang",
+            "year": 1979,
+            "genre": "Hip Hop",
+            "path": "Rappers-Delight.mp3",
+            "moreInfo": [
+                "1979 September - first recorded hit song of Hip Hop",
+                "#4 R&B, #36 Pop - first rap song to become Top 40 hit",
+                "Based on 'Good Times' by Chic (June 1979, #1 Pop, #1 R&B)",
+                "15-minute version was shortened for radio",
+                "Hip Hop origins: South Bronx, NYC 1970s - folk culture",
+                "Precursors: Signifying/The Dozens (oral word game), Jamaican Toasting"
+            ]
+        }
+    ]
+}
