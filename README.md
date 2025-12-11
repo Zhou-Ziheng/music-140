@@ -32,6 +32,34 @@ The app will be available at `http://localhost:3000`
 npm run build
 ```
 
+## Deployment
+
+This project is configured for GitHub Pages deployment.
+
+### Automatic Deployment (Recommended)
+
+The project includes a GitHub Actions workflow that automatically deploys to GitHub Pages when you push to the `main` branch.
+
+**Setup Steps:**
+
+1. Push your code to a GitHub repository
+2. Go to your repository settings on GitHub
+3. Navigate to **Settings** → **Pages**
+4. Under **Source**, select **GitHub Actions**
+5. The workflow will automatically deploy on every push to `main`
+
+Your site will be available at: `https://[your-username].github.io/[repository-name]/`
+
+### Manual Deployment
+
+You can also deploy manually using:
+
+```bash
+npm run deploy
+```
+
+This will build the project and push it to the `gh-pages` branch.
+
 ## Project Structure
 
 - `src/App.jsx` - Main app component
