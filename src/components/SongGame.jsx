@@ -15,7 +15,8 @@ function SongGame() {
 
   useEffect(() => {
     // Load metadata.json
-    fetch('/musics/metadata.json')
+    const baseUrl = import.meta.env.BASE_URL
+    fetch(`${baseUrl}musics/metadata.json`)
       .then(res => res.json())
       .then(data => {
         setSongs(data.music || [])
@@ -46,7 +47,8 @@ function SongGame() {
       cancelAnimationFrame(animationFrameRef.current)
     }
     
-    const audio = new Audio(`/musics/${song.path}`)
+    const baseUrl = import.meta.env.BASE_URL
+    const audio = new Audio(`${baseUrl}musics/${song.path}`)
     audioRef.current = audio
     
     // Wait for audio to load, then play a random section
