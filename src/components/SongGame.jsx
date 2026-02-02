@@ -54,7 +54,7 @@ function SongGame() {
     // Wait for audio to load, then play a random section
     audio.addEventListener('loadedmetadata', () => {
       setDuration(audio.duration)
-      playRandomSection(audio)
+      playFirst30Seconds(audio)
     })
     
     audio.addEventListener('timeupdate', () => {
@@ -107,19 +107,23 @@ function SongGame() {
     }
   }
 
-  const playRandomSection = (audio) => {
-    const audioDuration = audio.duration
-    // Play a 15-second section (or shorter if song is shorter)
-    const sectionLength = Math.min(15, audioDuration * 0.3)
-    const maxStartTime = Math.max(0, audioDuration - sectionLength)
-    const startTime = Math.random() * maxStartTime
-    
-    audio.currentTime = startTime
-    audio.play()
-    setIsPlaying(true)
-    
-    // Music will continue playing - no auto-pause
+const playFirst30Seconds = (audio) => {
+  audio.currentTime = 0
+  audio.play()
+  setIsPlaying(true)
+
+  // Stop at 30 seconds (or earlier if song is shorter)
+  const stopTime = Math.min(30, audio.duration)
+
+  if (intervalRef.current) {
+    clearTimeout(intervalRef.current)
   }
+
+  intervalRef.current = setTimeout(() => {
+    audio.pause()
+    setIsPlaying(false)
+  }, stopTime * 1000)
+}
 
   const handleNextSong = () => {
     if (songs.length > 0) {
@@ -143,7 +147,7 @@ function SongGame() {
 
   const handlePlayAgain = () => {
     if (audioRef.current && currentSong) {
-      playRandomSection(audioRef.current)
+      playFirst30Seconds(audioRef.current)
     }
   }
 
